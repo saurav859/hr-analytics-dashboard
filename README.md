@@ -1,55 +1,46 @@
-# hr-analytics-dashboard
-📊 HR Analytics Dashboard (Attrition Analysis)
-This project presents an interactive HR Analytics Dashboard built using Tableau to analyze employee attrition patterns and workforce trends.
-The goal is to help organizations identify key factors influencing employee turnover and support data-driven HR decisions.
+# HR Analytics Dashboard 📊
 
-🚀 Project Objective
-Analyze employee attrition across different dimensions
-Identify high-risk employee segments
-Provide actionable insights for HR teams
-Improve employee retention strategies
+## 🔍 Overview
+This project analyzes employee attrition using HR data to identify patterns across departments, age groups, gender, and job roles.
 
-📁 Dataset
-Source: Sample HR dataset (structured employee data)
-Features include:
-Age, Gender, Department
-Job Role, Salary, Education
-Years at Company
-Attrition (Yes/No)
-🛠️ Tools & Technologies
-Visualization Tool: Tableau
-Data Processing: Python (optional, if used)
-Database / Querying: SQL (if applicable)
-Version Control: GitHub
+---
 
-📊 Dashboard Features
-KPI Metrics:
-Total Employees
-Attrition Count
-Attrition Rate (%)
-Average Salary
-Average Age
-Visualizations:
-Attrition by Department
-Attrition by Age Group
-Attrition by Salary Slab
-Job Role vs Attrition
-Gender-wise Attrition Distribution
-Interactive Filters:
-Department
-Gender
-Education
-Job Role
+## 📌 Key Metrics
+- Total Employees: 1470
+- Attrition Count: 237
+- Attrition Rate: 16.12%
+- Active Employees: 1233
 
-📈 Key Insights
-Higher attrition observed in lower salary brackets
-Employees with less experience (0–3 years) show higher turnover
-Certain job roles have significantly higher attrition rates
-Younger workforce segments are more likely to leave
+---
 
-📌 Project Structure
-hr-analytics-dashboard/
-│── data/                 # Dataset files
-│── dashboard/            # Tableau workbook (.twbx / .twb)
-│── images/               # Dashboard screenshots
-│── README.md             # Project documentation
+## 📊 Dashboard Preview
+![Dashboard] - 
+<img width="2592" height="1628" alt="HR ANALYSTICS DASHBOARS" src="https://github.com/user-attachments/assets/24722137-b688-411a-b68a-fa51c02bf4ed" />
+
+---
+
+## 💡 Key Insights
+- Highest attrition observed in Sales department
+- Employees aged 25–35 show higher attrition trends
+- Job satisfaction strongly correlates with attrition
+
+---
+
+## 🛠️ Tools Used
+- Tableau / Power BI
+- Python (if used)
+- Excel
+
+---
+
+## 📁 Dataset
+(mention source or “sample HR dataset”)
+
+---
+
+##  Project Objective
+To help HR teams reduce attrition by identifying key drivers using data visualization.
+
+Author🚀
+- SAURAV PAWAR
+
